@@ -1,4 +1,96 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A Passing Breeze, a StuG III Ausf. G Blender visual study by mortal414."><title>A Passing Breeze — StuG III Ausf. G | mortal414</title><style>
-:root{color-scheme:dark;--paper:#e8e2d1;--muted:#b9b6a8;--bg:#141615;--panel:#20231f;--line:#41453b;--accent:#b2bd8a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.65 system-ui,-apple-system,sans-serif}a{color:var(--accent)}header,main,footer{max-width:1160px;margin:auto;padding:0 24px}header{display:flex;justify-content:space-between;gap:16px;align-items:center;padding-top:22px;padding-bottom:22px;border-bottom:1px solid var(--line)}header a{font-size:13px;text-decoration:none;letter-spacing:2px;text-transform:uppercase}small,.kicker{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.14;margin:0}h1{font-size:clamp(48px,9vw,96px);letter-spacing:-.045em}h2{font-size:38px}.intro{padding:52px 0 26px}.intro p{font-size:18px;max-width:690px;color:var(--muted)}.lead{width:100%;display:block;border:1px solid var(--line)}section{padding:48px 0;border-top:1px solid var(--line);margin-top:32px}.caption{display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}video{display:block;width:100%;aspect-ratio:16/9;background:#0a0a0a;border:1px solid var(--line);margin-top:20px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}figure{margin:0;background:var(--panel);border:1px solid var(--line)}figure img{display:block;width:100%;height:auto}figcaption{padding:13px 16px;color:var(--muted)}footer{color:var(--muted);padding-top:18px;padding-bottom:45px;border-top:1px solid var(--line)}@media(max-width:660px){header,main,footer{padding-left:16px;padding-right:16px}.grid{grid-template-columns:1fr}.intro{padding-top:32px}section{padding:28px 0}}
-</style></head><body><header><a href="https://github.com/mortal414">Mortal414 · Visual studies</a><small>Blender / 2027</small></header><main><div class="intro"><p class="kicker">StuG III Ausf. G · Field study</p><h1>A Passing Breeze</h1><p>A quiet cinematic study of weathered surfaces, soft field light, and the compact crew space. An original Blender artwork presented through a short film and selected rendered stills.</p></div><img class="lead" src="StuG%20III%20-%2002_Evening_field.jpg" alt="StuG III Ausf. G rendered in a landscape"><section><div class="caption"><h2>The film</h2><small>36 seconds · 1080p · 24 fps</small></div><video controls playsinline preload="metadata" poster="StuG%20III%20-%2002_Evening_field.jpg"><source src="StuG%20III%20G%20-%20A%20Passing%20Breeze%20-%20Web.mp4" type="video/mp4">Your browser cannot play the video. <a href="StuG%20III%20G%20-%20A%20Passing%20Breeze%20-%20Web.mp4">Download the film.</a></video></section><section><div class="caption"><h2>Selected stills</h2><small>Exterior / Interior</small></div><div class="grid"><figure><img src="StuG%20III%20-%2004_Rear_deck_from_starboard.jpg" alt="StuG III Ausf. G rear view" loading="lazy"><figcaption>01 / Rear deck</figcaption></figure><figure><img src="StuG%20III%20-%2008_Crew_compartment.jpg" alt="Rendered cabin" loading="lazy"><figcaption>02 / Crew compartment</figcaption></figure></div></section></main><footer>A Passing Breeze · Visual artwork by <a href="https://github.com/mortal414">mortal414</a> · <a href="https://github.com/mortal414/stug-iii-field-study">Repository</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A Passing Breeze, a StuG III Ausf. G Blender visual study by mortal414.">
+<title>A Passing Breeze — StuG III Ausf. G | mortal414</title>
+<style>
+:root{color-scheme:dark;--paper:#e8e2d1;--muted:#b9b6a8;--bg:#141615;--panel:#20231f;--line:#41453b;--accent:#b2bd8a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.65 system-ui,-apple-system,sans-serif}
+a{color:var(--accent);text-underline-offset:.22em}
+header,main,footer{max-width:1160px;margin:auto;padding:0 24px}
+header{display:flex;justify-content:space-between;gap:16px;align-items:center;padding-top:22px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+header a{font-size:13px;letter-spacing:2px;text-transform:uppercase}
+small,.kicker{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.14;margin:0}
+h1{font-size:clamp(48px,9vw,96px);letter-spacing:-.045em}
+h2{font-size:clamp(28px,5vw,38px)}
+.intro{padding:40px 0 20px}
+.intro p:not(.kicker){font-size:18px;max-width:690px;color:var(--muted)}
+.lead{width:100%;display:block;border:1px solid var(--line)}
+section{padding:48px 0;border-top:1px solid var(--line);margin-top:32px}
+.caption{display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0a0a0a;border:1px solid var(--line);margin-top:20px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+figure{margin:0;background:var(--panel);border:1px solid var(--line)}
+figure img{display:block;width:100%;height:auto}
+figcaption{padding:13px 16px;color:var(--muted)}
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1rem;color:var(--muted);padding-top:18px;padding-bottom:45px;border-top:1px solid var(--line)}
+a:focus-visible,video:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.full{display:block;cursor:zoom-in}
+.intro nav,footer nav{display:flex;gap:0 1.5rem;flex-wrap:wrap}
+.intro nav a,.file,footer a,header a{display:inline-flex;align-items:center;min-height:44px}
+.file{font-size:.93rem;margin-top:.3rem}
+@media(max-width:660px){
+header,main,footer{padding-left:16px;padding-right:16px}
+.grid{grid-template-columns:1fr}
+.intro{padding-top:32px}
+section{padding:28px 0}}
+</style>
+</head>
+<body>
+<header>
+  <a href="https://github.com/mortal414/mortal414/blob/main/3d-studies.md">3D Studies</a>
+  <small>Blender / 2027</small>
+</header>
+<main>
+  <div class="intro">
+    <p class="kicker">StuG III Ausf. G · Field study</p>
+    <h1>A Passing Breeze</h1>
+    <p>Look for the thin line arcing over the back of number 32. It almost disappears against the evening sky. The studio view shows it again above the spare wheels.</p>
+    <nav aria-label="On this page">
+      <a href="#film">Watch the film</a>
+      <a href="#stills">View stills</a>
+    </nav>
+  </div>
+  <a class="full" href="StuG%20III%20-%2002_Evening_field.jpg"><img class="lead" src="StuG%20III%20-%2002_Evening_field.jpg" width="1600" height="888" alt="Number 32 in tall grass at sunset, with a fine curved aerial above the rear deck"></a>
+
+  <section id="film" aria-labelledby="film-heading">
+    <div class="caption">
+      <h2 id="film-heading">The film</h2>
+      <small>36 seconds · 1080p · 24 fps · Silent</small>
+    </div>
+    <video controls playsinline preload="none" width="1920" height="1080" poster="StuG%20III%20-%2002_Evening_field.jpg" aria-label="A Passing Breeze, a silent Blender film of the StuG III Ausf. G">
+      <source src="StuG%20III%20G%20-%20A%20Passing%20Breeze%20-%20Web.mp4" type="video/mp4">
+    </video>
+    <a class="file" href="StuG%20III%20G%20-%20A%20Passing%20Breeze%20-%20Web.mp4">Open A Passing Breeze as MP4</a>
+  </section>
+
+  <section id="stills" aria-labelledby="stills-heading">
+    <div class="caption">
+      <h2 id="stills-heading">Behind the silhouette</h2>
+      <small>Open a still for full size</small>
+    </div>
+    <div class="grid">
+      <figure>
+        <a class="full" href="StuG%20III%20-%2004_Rear_deck_from_starboard.jpg"><img src="StuG%20III%20-%2004_Rear_deck_from_starboard.jpg" width="1344" height="836" alt="Open hatches, a curved aerial and two spare wheels on the rear deck under studio lights" loading="lazy"></a>
+        <figcaption>01 / Rear deck from the right</figcaption>
+      </figure>
+      <figure>
+        <a class="full" href="StuG%20III%20-%2008_Crew_compartment.jpg"><img src="StuG%20III%20-%2008_Crew_compartment.jpg" width="1600" height="1000" alt="A headset hangs to the left of a worn leather seat. A pencil rests on a map to the right." loading="lazy"></a>
+        <figcaption>02 / Crew compartment</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer>
+  <span>A Passing Breeze · <a href="https://github.com/mortal414">mortal414</a></span>
+  <nav aria-label="Related work">
+    <a href="https://github.com/mortal414/stug-iii-field-study">Repository</a>
+    <a href="https://mortal414.github.io/hetzer-field-study/">Earth &amp; Iron</a>
+  </nav>
+</footer>
+</body>
+</html>
